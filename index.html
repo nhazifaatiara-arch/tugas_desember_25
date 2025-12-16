@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Senja Rimba - Cozy & Gen Z Vibe</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght[400;600;700]&family=Lora:wght[400;700]&display=swap" rel="stylesheet">
+
+    <style>
+        /* =======================================
+        * 1. Global & Typography
+        * ======================================= */
+
+        :root {
+            
+            --clr-rimba-dark: #2c3e2e; 
+            --clr-rimba-medium: #4c684e;
+            --clr-senja-light: #f7e7ce;
+            --clr-kopi-dark: #6f4e37;
+            --clr-kopi-accent: #a27b5c;
+            --clr-text-light: #f7f7f7;
+            --clr-text-dark: #333333;
+
+            
+            --font-primary: 'Poppins', sans-serif;
+            --font-secondary: 'Lora', serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            line-height: 1.6;
+            color: var(--clr-text-dark);
+            background-color: var(--clr-senja-light); 
+        }
+
+        h1, h2, h3 {
+            font-family: var(--font-secondary);
+            color: var(--clr-rimba-dark);
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--clr-rimba-dark);
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--clr-kopi-accent);
+        }
+
+        /* =======================================
+        * 2. Header & Navigasi
+        * ======================================= */
+
+        header {
+            background-color: var(--clr-rimba-dark);
+            color: var(--clr-text-light);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: var(--font-secondary);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--clr-senja-light);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: var(--clr-text-light);
+            font-weight: 600;
+            padding: 0.5rem 0;
+            position: relative;
+            opacity: 0.8;
+        }
+
+        nav ul li a:hover {
+            color: var(--clr-senja-light);
+            opacity: 1;
+        }
+
+        /* Garis bawah hover ala Gen Z */
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            display: block;
+            margin-top: 5px;
+            right: 0;
+            background: var(--clr-kopi-accent);
+            transition: width 0.3s ease;
+        }
+
+        nav ul li a:hover:after {
+            width: 100%;
+            left: 0;
+            background: var(--clr-kopi-accent);
+        }
+
+
+        /* Tombol CTA di Navigasi */
+        .btn-cta {
+            background-color: var(--clr-kopi-accent);
+            color: var(--clr-text-light) !important;
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            opacity: 1 !important;
+        }
+
+        .btn-cta:hover {
+            background-color: var(--clr-kopi-dark);
+            transform: translateY(-2px);
+        }
+
+        /* =======================================
+        * 3. Hero Section
+        * ======================================= */
+
+        .hero-section {
+            /* PERHATIAN: Masih placeholder, ganti 'placeholder-rimba.jpg' dengan URL gambar asli Anda */
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('placeholder-rimba.jpg') no-repeat center center/cover;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--clr-text-light);
+            padding: 0 5%;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            color: var(--clr-senja-light);
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            font-family: var(--font-secondary);
+        }
+
+        .btn-main {
+            display: inline-block;
+            background-color: var(--clr-kopi-dark);
+            color: var(--clr-text-light);
+            padding: 12px 25px;
+            border-radius: 50px; 
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .btn-main:hover {
+            background-color: var(--clr-kopi-accent);
+            transform: scale(1.05); 
+        }
+
+        /* =======================================
+        * 4. General Section Styling
+        * ======================================= */
+
+        section {
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background-color: var(--clr-rimba-medium);
+            border-radius: 2px;
+        }
+
+        /* =======================================
+        * 5. Tentang Kami (About Section)
+        * ======================================= */
+
+        .about-section {
+            background-color: var(--clr-text-light); 
+        }
+
+        .vibe-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .vibe-card {
+            background-color: var(--clr-senja-light);
+            border: 1px solid var(--clr-kopi-accent);
+            border-radius: 10px;
+            padding: 30px;
+            flex: 1;
+            max-width: 400px;
+            text-align: left;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .vibe-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .vibe-card h3 {
+            color: var(--clr-kopi-dark);
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        .vibe-card.outdoor {
+            background-color: #e6f0e6; 
+        }
+
+        .vibe-card.indoor {
+            background-color: #fff8f0; 
+        }
+
+        /* =======================================
+        * 6. Menu Section
+        * ======================================= */
+
+        .menu-section {
+            background-color: var(--clr-rimba-dark);
+            color: var(--clr-text-light);
+        }
+
+        .menu-section h2 {
+            color: var(--clr-senja-light);
+        }
+
+        .menu-category {
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.1); 
+            border-radius: 10px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .menu-category h3 {
+            font-size: 1.75rem;
+            color: var(--clr-kopi-accent);
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--clr-kopi-dark);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .menu-list p {
+            font-size: 1.1rem;
+            margin: 10px 0;
+            padding: 8px 0;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.3);
+            color: var(--clr-text-light);
+        }
+
+        .menu-list p:last-child {
+            border-bottom: none;
+        }
+
+        /* Tombol main di menu section */
+        .menu-section .btn-main {
+            margin-top: 20px;
+            background-color: var(--clr-rimba-medium);
+        }
+        .menu-section .btn-main:hover {
+            background-color: var(--clr-rimba-dark);
+        }
+
+        /* =======================================
+        * 7. Review Section
+        * ======================================= */
+
+        .review-section {
+            background-color: var(--clr-senja-light);
+        }
+
+        .review-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .review-card {
+            background-color: var(--clr-text-light);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.05);
+            text-align: left;
+            border-top: 5px solid var(--clr-kopi-accent);
+            transition: transform 0.3s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .review-card p.quote {
+            font-family: var(--font-secondary);
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            color: var(--clr-kopi-dark);
+            position: relative;
+        }
+        
+        .review-card p.quote::before {
+            content: "“";
+            font-size: 2.5rem;
+            color: var(--clr-rimba-medium);
+            line-height: 0;
+            position: absolute;
+            top: 15px;
+            left: -10px;
+        }
+
+        .review-author {
+            font-weight: 700;
+            color: var(--clr-rimba-dark);
+            margin-top: 10px;
+            display: block;
+        }
+        
+        .review-rating {
+            color: #ffc107; 
+            margin-bottom: 5px;
+            font-size: 1.2rem;
+        }
+
+        /* =======================================
+        * 8. Lokasi Section Styling (Diperbarui)
+        * ======================================= */
+        .lokasi-info {
+            max-width: 600px;
+            margin: 20px auto 40px;
+            padding: 20px;
+            background-color: var(--clr-text-light);
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            text-align: left;
+        }
+        
+        .lokasi-info p {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+            color: var(--clr-rimba-dark);
+        }
+
+        .lokasi-info a {
+            display: inline-block;
+            margin-top: 15px;
+            color: var(--clr-kopi-accent);
+            font-weight: 600;
+            border-bottom: 2px solid var(--clr-kopi-accent);
+        }
+
+        /* =======================================
+        * 10. Footer
+        * ======================================= */
+
+        footer {
+            background-color: var(--clr-kopi-dark);
+            color: var(--clr-senja-light);
+            text-align: center;
+            padding: 20px 5%;
+            font-size: 0.9rem;
+        }
+        
+        /* =======================================
+        * 11. Back to Top Button
+        * ======================================= */
+        #back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--clr-kopi-accent);
+            color: var(--clr-text-light);
+            padding: 10px 15px;
+            border-radius: 50%; /* Membuat tombol menjadi lingkaran */
+            font-weight: 700;
+            font-size: 1.5rem;
+            line-height: 1;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            z-index: 1001;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        #back-to-top:hover {
+            background-color: var(--clr-kopi-dark);
+            transform: scale(1.1);
+        }
+
+
+        /* =======================================
+        * 12. Media Queries (Responsif)
+        * ======================================= */
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                padding: 1rem 5%;
+            }
+
+            nav ul {
+                margin-top: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .vibe-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .vibe-card {
+                max-width: 100%;
+            }
+
+            section {
+                padding: 50px 5%;
+            }
+
+            .review-container {
+                grid-template-columns: 1fr; 
+            }
+            
+            #back-to-top {
+                font-size: 1.2rem;
+                padding: 8px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="beranda">
+        <div class="logo">Kopi Senja Rimba</div>
+        <nav>
+            <ul>
+                <li><a href="#tentang">Tentang Kami</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#review">Review</a></li> 
+                <li><a href="#lokasi">Lokasi</a></li>
+                <li><a href="#pesan" class="btn-cta">Pesan Sekarang</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Our Place for Nongki Cozy Nature Vibes Ala GenZ.</h1>
+            <p>"Mau ngopi tapi di tempat biasa udah bosen? Disini aja,tempat yang bisa bikin masalah hilang seketika, Gas cobain!".</p>
+            <a href="#menu" class="btn-main">Menu Kopi & Camilan</a>
+        </div>
+    </section>
+
+    <section id="tentang" class="about-section">
+        <h2> Senja Rimba's Vibes</h2>
+        <div class="vibe-container">
+            <div class="vibe-card outdoor">
+                <h3>Outdoor: Sunset di Tepi Sungai With A Cup Of Americano</h3>
+                <p>Senja datang memerah awan,Jalan setapak menuju ke hutan.Duduk santai dengar suara air, 
+                Pesan kopi, nongkrong di kursi rotan.</p>
+            </div>
+            <div class="vibe-card indoor">
+                <h3>Indoor: Vintage Place With A Cup Of Latte</h3>
+                <p>Dinding kayu berwarna cokelat, Dekorasi klasik membuat hati nyaman. Secangkir Latte hangat, nikmat dan pekat, Tempat cozy buat hilangkan penat.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2>Menu Kami</h2>
+        <div class="menu-category">
+            <h3>☕ Kopi Rimba (Signature)</h3>
+            <div class="menu-list">
+                <p>Kopi Susu Senja [GenZ's Approved]</p>
+                <p>Espresso Klasik (Pahit & Strong)</p>
+                <p>V60 Single Origin (Fresh Brew)</p>
+                <p>Iced Americano [GenZ's Approved] </p>
+                <p>Kopi Susu Gula Aren (Hot & Iced)</p>
+                <p>Iced Butterscooth Coffe [GenZ's Approved]</p>
+            </div>
+        </div>
+        <div class="menu-category">
+            <h3>🍽️ Makanan Berat & Camilan</h3>
+            <div class="menu-list">
+                <p>Roti Bakar Nostalgia</p>
+                <p>Nasi Ayam Geprek [GenZ's Approved]</p>
+                <p>Nasi Ayam Sambal Matah [GenZ's Approved]</p>
+                <p>Chicken Katsu with Rice</p>
+                <p>Mix Platter [GenZ's Approved]</p>
+                <p>Donut (Classic Glaze/Bomboloni)</p>
+                <p>Smoked Beef & Egg Sandwich</p>
+            </div>
+        </div>
+        <a href="#" class="btn-main">Lihat Semua Menu</a>
+    </section>
+
+    <section id="review" class="review-section">
+        <h2>🔥 Kata GenZ Soal Tempat Ini</h2>
+        <div class="review-container">
+            
+            <div class="review-card">
+                <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                <p class="quote">"VIBESNYA KACAUU! Kopi susu senja-nya pecah, creamy tapi kopinya tetap berasa. Spot outdoor-nya asik buat healing dari tugas kuliah."</p>
+                <span class="review-author">— puput, 21</span>
+            </div>
+
+            <div class="review-card">
+                <div class="review-rating">⭐⭐⭐⭐</div>
+                <p class="quote">"Tempatnya instagramable parah. Cobain Nasi Ayam Sambal Matah-nya, pedesnya pas, porsinya ngenyangin"</p>
+                <span class="review-author">— Bima, 24</span>
+            </div>
+            
+            <div class="review-card">
+                <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                <p class="quote">"Pelayanannya cepat dan ramah. Iced Americano-nya strong banget, cocok buat lembur. Interior indoor-nya bikin betah lama-lama baristanya sih sebenernya cuci mata abisss."</p>
+                <span class="review-author">— Riri, 20</span>
+            </div>
+
+            <div class="review-card">
+                <div class="review-rating">⭐⭐⭐⭐</div>
+                <p class="quote">"Akhirnya nemu tempat ngopi dengan suasana alam yang beneran cozy. Donut-nya enak, manisnya pas, cocok buat teman ngobrol sore."</p>
+                <span class="review-author">— Tania, 20</span>
+            </div>
+            
+            <div class="review-card">
+                <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                <p class="quote">"Recommended! Kopi Butterscotch-nya wajib coba. Harga juga masih affordable buat kantong mahasiswa. Sering ada live music akustik juga!"</p>
+                <span class="review-author">— Fikri, 22</span>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="lokasi" class="about-section">
+        <h2>📍 Temukan Kami</h2>
+        <div class="lokasi-info">
+            <p>Jalan Curug Kepuh, Kalitimbang, Cibeber, Cilegon,</p>
+            <p>Lingkungan Jl. Kedung Baya No.Gedung 062, RT.02/RW.04,</p>
+            <p>Kalitimbang, Kebon Jati, Kota Cilegon, Banten 42424</p>
+            <a href="https://maps.app.goo.gl/ycgjJCs4zVT93CE46" target="_blank">Buka di Google Maps 🗺️</a>
+        </div>
+        <p style="margin-top: 15px; font-size: 0.95rem; color: var(--clr-kopi-dark);">Kopi Senja Rimba: Kedai Kopi Bernuansa Alam & Cozy di Cilegon.</p>
+    </section>
+    
+    <section id="galeri" class="galeri-section">
+        <h2>📸 Galeri Foto</h2>
+        <p>Lihat lebih dekat suasana cozy dan pemandangan alam kami. Segera hadir!</p>
+    </section>
+    
+    <a href="#beranda" id="back-to-top" title="Kembali ke Atas">↑</a>
+
+    <footer>
+        <p>© 2025 Kopi Senja Rimba. | Enjoy The Vibe.</p>
+    </footer>
+
+    </body>
+</html>
